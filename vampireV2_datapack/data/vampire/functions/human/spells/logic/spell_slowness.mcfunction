@@ -1,0 +1,2 @@
+give @a[team=Human,sort=nearest,limit=1] splash_potion{CustomPotionColor:6579300,custom_potion_effects:[{id:slowness,duration:4800},{id:unluck,duration:4800,amplifier:3}],display:{Name:'["Splash Potion of Vampiric Slowness"]',Lore:['["",{"text":"Slows down vampires for a while. Only effects vampires.","italic":false}]']}}
+execute at @s run function vampire:human/spells/recipes/clear_cauldron

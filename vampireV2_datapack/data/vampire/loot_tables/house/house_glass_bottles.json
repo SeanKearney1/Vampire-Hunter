@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+    {
+        "rolls": {
+            "type": "minecraft:uniform",
+            "min": 8,
+            "max": 11
+        },
+        "entries": [
+        {
+            "type": "minecraft:item",
+            "name": "glass_bottle",
+            "weight": 1,
+            "functions": [
+            {
+                "function": "minecraft:set_count",
+                "count": 64,
+                "add": true
+            }
+            ]
+        }
+        ]
+    }
+    ]
+}

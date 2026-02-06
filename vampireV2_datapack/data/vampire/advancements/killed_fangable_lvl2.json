@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "killed_fangable": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#vampire:fangable_lvl2"
+        }
+      }
+    }
+  }
+}

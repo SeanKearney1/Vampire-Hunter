@@ -1,0 +1,12 @@
+############################################
+# P L A G U E   A B I L I T I E S
+############################################
+execute if score @s VampireUseSplashPotion matches 1.. if entity @s[scores={Blood=100..},nbt={SelectedItemSlot:4}] run function vampire:vampire/plague/asymptomatic
+execute if score @s VampireUseSplashPotion matches 1.. if entity @s[scores={Blood=400..},nbt={SelectedItemSlot:5}] run function vampire:vampire/plague/contagion
+execute if score @s VampireUseSplashPotion matches 1.. if entity @s[scores={Blood=700..},nbt={SelectedItemSlot:6}] run function vampire:vampire/plague/burning_fever
+scoreboard players set @s VampireUseSplashPotion 0
+
+############################################
+# D U R A T I O N   A B I L I T I E S
+############################################
+execute if score @s VampireAbility1Duration matches 1.. run function vampire:vampire/plague/asymptomatic

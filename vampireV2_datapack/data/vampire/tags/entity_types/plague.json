@@ -1,0 +1,9 @@
+{    
+    "replace": false,
+    "values": [        
+        "#vampire:clawable",
+        "#vampire:undead",
+        "minecraft:bat",
+        "minecraft:slime"
+    ]
+}

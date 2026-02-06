@@ -1,0 +1,3 @@
+execute at @s[scores={FangCooldown=0}] if entity @e[type=#vampire:fangable,team=!Vampire,team=!Ghost,distance=..3] run scoreboard players add @s Blood 1
+execute at @s[scores={FangCooldown=0}] if entity @e[type=#vampire:fangable,team=!Vampire,team=!Ghost,distance=..3] run damage @e[type=#vampire:fangable,team=!Vampire,team=!Ghost,sort=nearest,limit=1,distance=..3] 2 minecraft:magic by @s from @s
+scoreboard players set @s[scores={FangCooldown=0}] FangCooldown 20

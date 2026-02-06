@@ -1,0 +1,14 @@
+{
+    "placement": {
+        "type": "minecraft:random_spread",
+        "spacing": 49,
+        "separation": 48,
+        "salt": 1646207470
+    },
+    "structures": [
+        {
+            "structure": "vampire:vampire_castle",
+            "weight": 1
+        }
+    ]
+}

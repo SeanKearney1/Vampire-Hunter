@@ -1,0 +1,1 @@
+execute at @s as @e[type=#vampire:possessable,distance=..8,scores={SpiritIndex=0..}] unless entity @s[scores={VampireClass=-1..}] run function vampire:human/scarecrows/spirit_scarecrow/banish_spirit

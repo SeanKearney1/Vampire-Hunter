@@ -1,0 +1,7 @@
+function vampire:human/scarecrows/vision_scarecrow/give_scarecrow
+function vampire:human/scarecrows/blood_scarecrow/give_scarecrow
+function vampire:human/scarecrows/medical_scarecrow/give_scarecrow
+function vampire:human/scarecrows/flight_scarecrow/give_scarecrow
+function vampire:human/scarecrows/sunlight_scarecrow/give_scarecrow
+function vampire:human/scarecrows/buff_scarecrow/give_scarecrow
+function vampire:human/scarecrows/spirit_scarecrow/give_scarecrow

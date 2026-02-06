@@ -1,0 +1,74 @@
+{
+    "processors": [
+        {
+            "processor_type": "minecraft:rule",
+            "rules": [
+                {
+                    "input_predicate": {
+                        "block": "minecraft:light_gray_concrete",
+                        "predicate_type": "minecraft:random_block_match",
+                        "probability": 0.15
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": {
+                        "Name": "minecraft:light_gray_wool"
+                    }
+                },
+                {
+                    "input_predicate": {
+                        "block": "minecraft:light_gray_concrete",
+                        "predicate_type": "minecraft:random_block_match",
+                        "probability": 0.15
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": {
+                        "Name": "minecraft:gray_wool"
+                    }
+                },
+                {
+                    "input_predicate": {
+                        "block": "minecraft:light_gray_concrete",
+                        "predicate_type": "minecraft:random_block_match",
+                        "probability": 0.1
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": {
+                        "Name": "minecraft:light_gray_stained_glass"
+                    }
+                },
+                {
+                    "input_predicate": {
+                        "block": "minecraft:light_gray_concrete",
+                        "predicate_type": "minecraft:random_block_match",
+                        "probability": 0.1
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": {
+                        "Name": "minecraft:gray_stained_glass"
+                    }
+                },
+                {
+                    "input_predicate": {
+                        "block": "minecraft:light_gray_concrete",
+                        "predicate_type": "minecraft:random_block_match",
+                        "probability": 0.25
+                    },
+                    "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                    },
+                    "output_state": {
+                        "Name": "minecraft:gray_concrete"
+                    }
+                }
+            ]
+        }
+    ]
+}

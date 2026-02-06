@@ -1,0 +1,9 @@
+{    
+    "replace": false,
+    "values": [   
+        "minecraft:ender_dragon",
+        "minecraft:player",
+        "minecraft:ravager",
+        "minecraft:warden"
+    ]
+}

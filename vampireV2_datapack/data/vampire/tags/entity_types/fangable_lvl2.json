@@ -1,0 +1,13 @@
+{
+    "replace": false,
+    "values": [
+        "minecraft:creeper",
+        "minecraft:endermite",
+        "minecraft:hoglin",
+        "minecraft:piglin",
+        "minecraft:pillager",
+        "minecraft:polar_bear",
+        "minecraft:shulker",
+        "minecraft:vindicator"
+    ]
+}

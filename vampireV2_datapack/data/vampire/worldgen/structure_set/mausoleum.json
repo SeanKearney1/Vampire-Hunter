@@ -1,0 +1,15 @@
+{
+    "placement": {
+        "type": "minecraft:random_spread",
+        "separation": 36,
+        "spacing": 48,
+        "salt": 1646207470,
+        "spread_type": "triangular"
+    },
+    "structures": [
+        {
+            "structure": "vampire:mausoleum",
+            "weight": 1
+        }
+    ]
+}

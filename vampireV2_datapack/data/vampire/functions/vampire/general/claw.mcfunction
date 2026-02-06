@@ -1,0 +1,2 @@
+# "Clawing" entitiy if possible.
+execute at @s as @e[type=#vampire:clawable,distance=..2,team=!Vampire,team=!Ghost] run tag @e[team=!Vampire,team=!Ghost,type=#vampire:clawable,distance=..2,sort=nearest,limit=1] add clawed

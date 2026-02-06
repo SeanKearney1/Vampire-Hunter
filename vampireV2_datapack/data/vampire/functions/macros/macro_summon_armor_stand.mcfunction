@@ -1,0 +1,1 @@
+$summon armor_stand $(X) $(Y) $(Z) {Invisible:0b,Invulnerable:1b,NoGravity:1b,Tags:[BrokenSpiritStatue]}

@@ -1,0 +1,1 @@
+summon firework_rocket ~ ~1 ~ {Life:0,LifeTime:25,FireworksItem:{id:firework_rocket,tag:{Fireworks:{Flight:2,Explosions:[{Type:1,Flicker:1b,Trail:1b,Colors:[I;13832722,11276818,15733266],FadeColors:[I;16764365,14853284]}]}},Count:1}}

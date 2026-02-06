@@ -1,0 +1,4 @@
+gamerule doInsomnia false
+gamerule reducedDebugInfo true
+gamerule playersSleepingPercentage 200
+#gamerule announceAdvancements false

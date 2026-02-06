@@ -1,0 +1,2 @@
+execute as @a[team=Ghost,gamemode=!spectator] run gamemode spectator @s
+execute as @a[team=Ghost] unless entity @s[nbt={active_effects:[{id:"minecraft:darkness"}]}] run effect give @s darkness infinite 255 true
